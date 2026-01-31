@@ -15,3 +15,5 @@ Một hệ quả quan trọng của quyết định này là khả năng đảm 
 Cần nhấn mạnh rằng VietStrict không cạnh tranh với các phương pháp gõ như Telex hay VNI. Các phương pháp đó tồn tại ở tầng nhập liệu, nơi mục tiêu là tối ưu cho tốc độ và sự thoải mái của người dùng, chấp nhận sự linh hoạt và sửa ngược chuỗi đã gõ. VietStrict tồn tại ở tầng biểu diễn nội bộ, nơi mọi linh hoạt phải được chuẩn hoá thành một dạng duy nhất để máy có thể xử lý một cách nhất quán và kiểm chứng được. Một IME hoàn toàn có thể cho phép người dùng đặt dấu linh hoạt, nhưng khi xuất ra dạng nội bộ, vẫn chuẩn hoá về VietStrict với thanh điệu ở cuối âm tiết.
 
 Tóm lại, việc đặt ký tự thanh điệu ở vị trí cuối âm tiết trong VietStrict là một lựa chọn có cơ sở vững chắc từ cả ba góc độ: ngôn ngữ học, nhận thức–vận động và khoa học máy tính. Đây không phải là một quyết định tuỳ tiện hay thuần kỹ thuật, mà là một chuẩn hoá có chủ đích nhằm bảo toàn cấu trúc âm tiết, đơn giản hoá phân tích và tối ưu cho các hệ thống xử lý tiếng Việt ở quy mô lớn.
+
+**Next**: [Orthography‐Notes] (https://github.com/vinhlocnguyen-daviteq/vietstrict/wiki/Orthography%E2%80%90Notes)
