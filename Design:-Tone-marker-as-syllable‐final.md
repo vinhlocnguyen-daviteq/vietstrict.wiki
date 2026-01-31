@@ -16,4 +16,4 @@ Cần nhấn mạnh rằng VietStrict không cạnh tranh với các phương ph
 
 Tóm lại, việc đặt ký tự thanh điệu ở vị trí cuối âm tiết trong VietStrict là một lựa chọn có cơ sở vững chắc từ cả ba góc độ: ngôn ngữ học, nhận thức–vận động và khoa học máy tính. Đây không phải là một quyết định tuỳ tiện hay thuần kỹ thuật, mà là một chuẩn hoá có chủ đích nhằm bảo toàn cấu trúc âm tiết, đơn giản hoá phân tích và tối ưu cho các hệ thống xử lý tiếng Việt ở quy mô lớn.
 
-**Next**: [Orthography‐Notes] (https://github.com/vinhlocnguyen-daviteq/vietstrict/wiki/Orthography%E2%80%90Notes)
+**Next:** [Orthography‐Notes](https://github.com/vinhlocnguyen-daviteq/vietstrict/wiki/Orthography%E2%80%90Notes)
