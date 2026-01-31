@@ -17,3 +17,5 @@ Cần nhấn mạnh rằng các quyết định trên không nhằm “cải cá
 Do đó, khi một số chuỗi VietStrict trông khác với kỳ vọng trực giác ban đầu, đó thường là dấu hiệu cho thấy trực giác đó xuất phát từ thói quen nhìn chữ viết hai chiều hoặc thói quen gõ phím, chứ không phải từ cấu trúc âm tiết thực sự. Trang này nên được đọc như một lời nhắc rằng VietStrict ưu tiên mô hình ngôn ngữ học và hình thức hơn là sự quen mắt, và rằng sự “lạ” ban đầu chính là hệ quả của việc bỏ đi các lớp mơ hồ vốn tồn tại lâu nay trong biểu diễn chữ viết tiếng Việt.
 
 Tóm lại, Orthography Notes không nhằm dạy cách viết tiếng Việt, mà nhằm làm rõ ranh giới giữa những gì là cấu trúc âm tiết có thật và những gì chỉ là quy ước trình bày. Việc hiểu rõ ranh giới này là điều kiện cần để đánh giá VietStrict một cách công bằng và sử dụng nó đúng mục đích trong các hệ thống xử lý kỹ thuật.
+
+**Next:** [Reference Implementation](https://github.com/vinhlocnguyen-daviteq/vietstrict/wiki/Reference-Implementation)
