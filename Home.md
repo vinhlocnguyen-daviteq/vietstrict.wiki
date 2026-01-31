@@ -55,12 +55,17 @@ VietStrict phù hợp cho các ngữ cảnh mà chữ Quốc ngữ hiện tại 
 - **python/** — reference implementation (Python)
 
 ### 📘 Wiki (giải thích & rationale)
-- **Getting Started** — chạy thử nhanh
-- **Core Concepts** — mô hình âm tiết, deterministic parsing
-- **Design Principles** — lý do các quyết định thiết kế
-- **Orthography Notes** — các điểm đặc thù của tiếng Việt
-- **Reference Implementation** — hướng dẫn code
-- **FAQ** — các câu hỏi thường gặp
+
+Nếu bạn mới tiếp cận VietStrict, **nên đọc Wiki theo thứ tự sau**:
+
+1. **Getting Started** — chạy thử VietStrict và quan sát hành vi encode/decode
+2. **Core Concepts** — hiểu mô hình âm tiết, dạng chuẩn và parse quyết định
+3. **Design: Tone marker as syllable-final** — lý do thiết kế quan trọng nhất
+4. **Orthography Notes** — các điểm đặc thù và dễ nhầm của tiếng Việt
+5. **Reference Implementation** — cấu trúc code và nguyên tắc triển khai
+6. **FAQ** — giải đáp các câu hỏi và phản biện thường gặp
+
+Wiki mang tính **giải thích và phân tích**, trong khi **SPEC.md** là tài liệu **chuẩn tắc** để triển khai.
 
 ---
 
@@ -125,3 +130,7 @@ mà cố **làm rõ cấu trúc** để máy có thể xử lý tiếng Việt m
 
 Nếu bạn quan tâm đến *representation hơn là presentation*,  
 VietStrict được thiết kế cho bạn.
+
+---
+
+**Next:** [Getting Started](Getting Started)
