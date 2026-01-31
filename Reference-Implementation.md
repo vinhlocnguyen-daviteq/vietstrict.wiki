@@ -12,6 +12,12 @@ Lớp thứ ba là xử lý ở mức văn bản, nơi các âm tiết được 
 
 Một điểm quan trọng cần lưu ý là reference implementation được thiết kế để thoả mãn các bất biến hình thức của VietStrict. Cụ thể, mọi test vector hợp lệ đều phải thoả mãn hai điều kiện: encode(decode(x)) = x với mọi chuỗi VietStrict hợp lệ, và decode(encode(y)) = y với mọi chuỗi Quốc ngữ hợp lệ trong phạm vi spec. Bộ test đi kèm đóng vai trò như một tập kiểm chứng cho các bất biến này, và mọi thay đổi đối với code hoặc đặc tả đều phải được phản ánh bằng việc cập nhật test tương ứng.
 
+Cần lưu ý rằng việc giải mã (decode) trong VietStrict được định nghĩa với phạm vi là **các âm tiết tiếng Việt** đã được mã hoá theo VS1D. VietStrict được thiết kế để biểu diễn và xử lý cấu trúc âm tiết tiếng Việt, chứ không nhằm diễn giải mọi chuỗi ASCII nói chung.
+
+Do đó, việc giải mã chỉ được đảm bảo đúng khi áp dụng lên văn bản đã biết trước là VietStrict cho tiếng Việt. Các từ tiếng nước ngoài, tên riêng, thương hiệu hoặc các chuỗi không tuân theo cấu trúc âm tiết tiếng Việt nằm ngoài phạm vi đảm bảo của phép decode, trừ khi có thêm ngữ cảnh hoặc thông tin phân loại đi kèm.
+
+Sự phân biệt này là có chủ ý. VietStrict định nghĩa một hệ chữ viết và một phép mã hoá cho tiếng Việt, chứ không cố gắng trở thành một bộ giải mã đa ngôn ngữ cho văn bản trộn. Trong bối cảnh dài hạn, khi VietStrict được sử dụng như một chữ viết chính, nhu cầu giải mã ngược về chữ Quốc ngữ sẽ tự nhiên không còn.
+
 Reference implementation không nhằm bao phủ mọi biến thể hay mọi từ vay mượn có thể xuất hiện trong thực tế. Phạm vi của nó được giới hạn có chủ ý để giữ cho mô hình âm tiết rõ ràng và không mơ hồ. Những mở rộng ngoài phạm vi này, nếu cần thiết, nên được thảo luận ở mức đặc tả trước khi được hiện thực hoá trong code.
 
 Cuối cùng, cần nhấn mạnh rằng reference implementation không phải là “cách duy nhất đúng” để triển khai VietStrict. Nó là một bản hiện thực tối giản, minh bạch và dễ đọc, nhằm giúp người đọc hiểu rõ đặc tả đang yêu cầu điều gì. Các triển khai khác có thể được viết bằng ngôn ngữ khác, với cấu trúc khác, miễn là chúng tuân thủ SPEC và vượt qua cùng bộ test vector. Trong bối cảnh đó, reference implementation đóng vai trò như một điểm neo chung, giúp đảm bảo rằng mọi triển khai VietStrict đều nói cùng một ngôn ngữ hình thức.
