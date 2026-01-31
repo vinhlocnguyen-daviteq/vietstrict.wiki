@@ -19,3 +19,7 @@ VietStrict cũng phân biệt rõ giữa **biểu diễn (representation)** và 
 Một điểm cần nhấn mạnh là VietStrict không cố gắng giữ lại hình dáng trực quan của chữ Quốc ngữ trong không gian hai chiều. Thay vào đó, VietStrict bảo toàn cấu trúc trừu tượng của âm tiết và trình tự nhận thức của việc viết, rồi ánh xạ chúng sang chuỗi ký tự 1D. Việc hy sinh một phần “quen mắt” là chủ ý, nhằm đổi lấy tính rõ ràng, chặt chẽ và khả năng xử lý máy ở quy mô lớn.
 
 Tóm lại, các khái niệm cốt lõi của VietStrict có thể được hiểu như sau: âm tiết là đơn vị trung tâm, mỗi âm tiết có một dạng viết chuẩn duy nhất, thanh điệu được mã hoá như một hậu tố, và toàn bộ hệ thống được thiết kế để phân tích một cách xác định và đảo ngược tuyệt đối. Những nguyên tắc này tạo nền tảng cho mọi quyết định thiết kế chi tiết hơn trong VietStrict, và là lý do vì sao VietStrict phù hợp cho các hệ thống xử lý kỹ thuật hơn là cho mục đích gõ văn bản thông thường.
+
+---
+
+**Next:** [Design: Tone marker as syllable-final](https://github.com/vinhlocnguyen-daviteq/vietstrict/wiki/Design:-Tone-marker-as-syllable%E2%80%90final)
