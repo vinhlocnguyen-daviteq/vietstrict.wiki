@@ -16,4 +16,4 @@ Reference implementation không nhằm bao phủ mọi biến thể hay mọi t�
 
 Cuối cùng, cần nhấn mạnh rằng reference implementation không phải là “cách duy nhất đúng” để triển khai VietStrict. Nó là một bản hiện thực tối giản, minh bạch và dễ đọc, nhằm giúp người đọc hiểu rõ đặc tả đang yêu cầu điều gì. Các triển khai khác có thể được viết bằng ngôn ngữ khác, với cấu trúc khác, miễn là chúng tuân thủ SPEC và vượt qua cùng bộ test vector. Trong bối cảnh đó, reference implementation đóng vai trò như một điểm neo chung, giúp đảm bảo rằng mọi triển khai VietStrict đều nói cùng một ngôn ngữ hình thức.
 
-**Next:** [FAQ]()
+**Next:** [FAQ](https://github.com/vinhlocnguyen-daviteq/vietstrict/wiki/FAQ)
