@@ -114,3 +114,5 @@ Nếu bạn quan tâm đến biểu diễn kỹ thuật, parse quyết định v
 bạn đang ở đúng chỗ.
 
 ---
+
+**Next:** [Core Concepts](https://github.com/vinhlocnguyen-daviteq/vietstrict/wiki/Core-Concepts)
