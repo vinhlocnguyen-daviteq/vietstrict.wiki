@@ -133,4 +133,4 @@ VietStrict được thiết kế cho bạn.
 
 ---
 
-**Next:** [Getting Started](Getting Started)
+**Next:** [Getting Started](https://github.com/vinhlocnguyen-daviteq/vietstrict/wiki/Getting-Started)
